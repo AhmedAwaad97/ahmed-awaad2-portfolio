@@ -1,1017 +1,542 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="Ahmed Mahmoud Awaad, DipIFR — Senior Accountant & Power BI Data Analyst | Aspiring Chief Accountant. 6+ years in retail, FMCG, chemical & ICT. ERP (D365, AX), ZATCA/VAT, BNPL reconciliation, Power BI dashboards. Based in Riyadh, KSA." />
-  <meta name="author" content="Ahmed Mahmoud Awaad" />
-  <title>Ahmed Awaad, DipIFR | Senior Accountant &amp; Power BI Analyst</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmed Mahmoud Awaad | Senior Accountant, ACCA DipIFR and Power BI</title>
+  <meta name="description" content="Ahmed Mahmoud Awaad, Senior Accountant and ACCA DipIFR holder in Riyadh. Financial reporting, IFRS, VAT and ZATCA, Microsoft Dynamics 365 and Power BI dashboards.">
+  <meta name="author" content="Ahmed Mahmoud Awaad">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#070E1A">
+  <link rel="canonical" href="https://ahmedawaad97.github.io/ahmed-awaad2-portfolio/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Ahmed Mahmoud Awaad">
+  <meta property="og:title" content="Ahmed Mahmoud Awaad | Senior Accountant, ACCA DipIFR">
+  <meta property="og:description" content="Senior Accountant and ACCA DipIFR holder with Power BI dashboards for financial reporting, VAT and ZATCA, and Dynamics 365.">
+  <meta property="og:url" content="https://ahmedawaad97.github.io/ahmed-awaad2-portfolio/">
+  <meta property="og:image" content="https://ahmedawaad97.github.io/ahmed-awaad2-portfolio/assets/images/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ahmed Mahmoud Awaad, Senior Accountant, ACCA DipIFR, Power BI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ahmed Mahmoud Awaad | Senior Accountant, ACCA DipIFR">
+  <meta name="twitter:description" content="Senior Accountant and ACCA DipIFR holder with Power BI dashboards for financial reporting, VAT and ZATCA, and Dynamics 365.">
+  <meta name="twitter:image" content="https://ahmedawaad97.github.io/ahmed-awaad2-portfolio/assets/images/og-card.png">
 
-  <!-- AOS -->
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/site.css">
 
-  <!-- Font Awesome 6 -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
-
-  <style>
-    /* ---------- RESET & GLOBAL ---------- */
-    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { height: 100%; scroll-behavior: smooth; }
-
-    body {
-      font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-      background: #0a0a16;
-      color: #e8eeff;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: #4cc9f0; text-decoration: none; transition: color 0.2s ease; }
-    a:hover, a:focus-visible { color: #a2e3ff; text-decoration: underline; }
-
-    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border-width: 0; }
-
-    .skip-link {
-      position: absolute; top: -40px; left: 0;
-      background: #4cc9f0; color: #0a0a16;
-      padding: 8px 16px; z-index: 2000;
-      border-radius: 0 0 8px 0; font-weight: 600; transition: top 0.2s;
-    }
-    .skip-link:focus { top: 0; }
-
-    /* ---------- NAVBAR ---------- */
-    nav {
-      position: fixed; top: 0; left: 0; width: 100%;
-      background: rgba(10, 10, 22, 0.92);
-      backdrop-filter: blur(14px);
-      z-index: 1000;
-      padding: 0.8rem 2rem;
-      transition: all 0.25s ease;
-      border-bottom: 1px solid rgba(76, 201, 240, 0.15);
-    }
-    nav.scrolled {
-      padding: 0.5rem 2rem;
-      background: rgba(10, 10, 22, 0.98);
-      box-shadow: 0 4px 24px rgba(0,0,0,0.5);
-    }
-    .nav-inner {
-      max-width: 1280px; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between;
-    }
-    .logo {
-      font-size: 1.4rem; font-weight: 800;
-      background: linear-gradient(135deg, #4cc9f0, #b089ff);
-      -webkit-background-clip: text; background-clip: text; color: transparent;
-    }
-    .nav-links { display: flex; gap: 1.4rem; list-style: none; }
-    .nav-links a {
-      color: #cbd5e6; font-weight: 500; font-size: 0.9rem;
-      padding: 0.4rem 0; border-bottom: 2px solid transparent;
-      transition: color 0.2s, border-color 0.2s;
-    }
-    .nav-links a:hover, .nav-links a:focus-visible {
-      color: #4cc9f0; border-bottom-color: #4cc9f0; text-decoration: none;
-    }
-    .menu-toggle {
-      display: none; background: none; border: none;
-      font-size: 1.5rem; color: #4cc9f0; cursor: pointer;
-    }
-
-    /* ---------- HERO ---------- */
-    header {
-      min-height: 88vh;
-      display: flex; align-items: center; justify-content: center; text-align: center;
-      background: radial-gradient(ellipse at 60% 40%, #0e1530 0%, #0a0a16 70%);
-      padding: 7rem 1.5rem 4rem;
-      margin-top: 60px;
-      position: relative;
-      overflow: hidden;
-    }
-    header::before {
-      content: '';
-      position: absolute; top: -80px; right: -80px;
-      width: 420px; height: 420px;
-      background: radial-gradient(circle, rgba(76,201,240,0.07) 0%, transparent 70%);
-      border-radius: 50%;
-      pointer-events: none;
-    }
-    .hero { max-width: 860px; position: relative; }
-    .hero-eyebrow {
-      display: inline-block;
-      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em;
-      text-transform: uppercase; color: #4cc9f0;
-      background: rgba(76,201,240,0.08);
-      border: 1px solid rgba(76,201,240,0.25);
-      padding: 0.3rem 0.9rem; border-radius: 20px;
-      margin-bottom: 1.2rem;
-    }
-    .hero h1 {
-      font-size: 3rem; font-weight: 800; line-height: 1.15;
-      background: linear-gradient(135deg, #ffffff 30%, #4cc9f0 100%);
-      -webkit-background-clip: text; background-clip: text; color: transparent;
-      margin-bottom: 0.7rem;
-    }
-    .hero h1 small {
-      font-size: 1.4rem;
-      font-weight: 600;
-      background: none;
-      -webkit-background-clip: unset;
-      background-clip: unset;
-      color: #94a3b8;
-      display: block;
-    }
-    .hero h2 {
-      font-size: 1.15rem; font-weight: 500; color: #94a3b8;
-      margin-bottom: 1.4rem;
-    }
-    .hero-summary {
-      font-size: 0.97rem; max-width: 720px; margin: 0 auto 1.8rem;
-      color: #b9c3dc; line-height: 1.75;
-    }
-    .hero-badges {
-      display: flex; flex-wrap: wrap; gap: 0.7rem;
-      justify-content: center; margin-bottom: 1.8rem;
-    }
-    .badge {
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(76,201,240,0.2);
-      color: #cbd5e6; font-size: 0.78rem; font-weight: 500;
-      padding: 0.3rem 0.85rem; border-radius: 20px;
-      display: inline-flex; align-items: center; gap: 0.4rem;
-    }
-    .badge i { color: #4cc9f0; font-size: 0.7rem; }
-    .badge-dipifr {
-      background: rgba(76,201,240,0.12);
-      border-color: #4cc9f0;
-      color: #4cc9f0;
-    }
-    .contact-inline {
-      display: flex; gap: 1.4rem; justify-content: center;
-      flex-wrap: wrap; font-size: 0.88rem; color: #94a3b8;
-    }
-    .contact-inline i { margin-right: 5px; color: #4cc9f0; }
-    .contact-inline a { color: #94a3b8; }
-    .contact-inline a:hover { color: #4cc9f0; text-decoration: none; }
-    .hero-cta {
-      display: flex; gap: 1rem; justify-content: center;
-      flex-wrap: wrap; margin-top: 1.8rem;
-    }
-    .btn-primary {
-      background: linear-gradient(135deg, #4cc9f0, #6a82ff);
-      color: #0a0a16; font-weight: 700; font-size: 0.9rem;
-      padding: 0.7rem 1.6rem; border-radius: 2rem;
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      transition: all 0.2s; text-decoration: none;
-    }
-    .btn-primary:hover { opacity: 0.9; transform: translateY(-2px); text-decoration: none; color: #0a0a16; }
-    .btn-outline {
-      background: transparent;
-      border: 1px solid rgba(76,201,240,0.4);
-      color: #4cc9f0; font-weight: 600; font-size: 0.9rem;
-      padding: 0.7rem 1.6rem; border-radius: 2rem;
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      transition: all 0.2s; text-decoration: none;
-    }
-    .btn-outline:hover { background: rgba(76,201,240,0.08); transform: translateY(-2px); text-decoration: none; }
-
-    /* ---------- SECTIONS ---------- */
-    section {
-      padding: 4.5rem 1.5rem;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-    .section-title {
-      font-size: 1.85rem; font-weight: 700; color: #4cc9f0;
-      border-left: 4px solid #4cc9f0;
-      padding-left: 1rem;
-      margin-bottom: 0.4rem;
-    }
-    .section-sub {
-      color: #64748b; font-size: 0.88rem;
-      padding-left: 1.2rem; margin-bottom: 2rem;
-    }
-
-    /* ---------- ABOUT ---------- */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2rem;
-      margin-top: 0.5rem;
-    }
-    .about-text p {
-      font-size: 0.95rem; color: #b9c3dc; margin-bottom: 1rem; line-height: 1.8;
-    }
-    .about-stats {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-content: start;
-    }
-    .stat-box {
-      background: rgba(18, 18, 42, 0.7);
-      backdrop-filter: blur(4px);
-      border: 1px solid #1e1e38;
-      border-radius: 1rem; padding: 1.2rem;
-      text-align: center; transition: border-color 0.2s;
-    }
-    .stat-box:hover { border-color: #4cc9f0; }
-    .stat-num {
-      font-size: 2rem; font-weight: 800;
-      background: linear-gradient(135deg, #4cc9f0, #b089ff);
-      -webkit-background-clip: text; background-clip: text; color: transparent;
-    }
-    .stat-label { font-size: 0.75rem; color: #64748b; margin-top: 0.2rem; }
-
-    /* ---------- HIGHLIGHTS ---------- */
-    .highlights-grid {
-      display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem;
-      justify-content: center; margin-top: 0.5rem;
-    }
-    .highlight-badge {
-      background: rgba(76,201,240,0.06);
-      border: 1px solid rgba(76,201,240,0.2);
-      backdrop-filter: blur(4px);
-      padding: 0.4rem 1.2rem;
-      border-radius: 40px;
-      font-size: 0.85rem;
-      font-weight: 500;
-      color: #e8eeff;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .highlight-badge i { color: #4cc9f0; }
-
-    /* ---------- SKILLS ---------- */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
-      gap: 1.2rem; margin-top: 0.5rem;
-    }
-    .skill-card {
-      background: rgba(18, 18, 42, 0.7);
-      backdrop-filter: blur(4px);
-      border-radius: 1rem; padding: 1.3rem;
-      text-align: center; transition: all 0.3s ease;
-      border: 1px solid #1e1e38;
-    }
-    .skill-card:hover {
-      transform: translateY(-5px);
-      border-color: #4cc9f0;
-      box-shadow: 0 10px 28px -10px rgba(76,201,240,0.2);
-    }
-    .skill-card i { font-size: 1.9rem; color: #4cc9f0; margin-bottom: 0.6rem; }
-    .skill-card h3 { font-size: 1rem; margin-bottom: 0.3rem; color: #e8eeff; }
-    .skill-card p { font-size: 0.78rem; color: #64748b; }
-
-    /* ---------- EXPERIENCE ---------- */
-    .exp-card {
-      background: rgba(14, 14, 34, 0.8);
-      backdrop-filter: blur(4px);
-      border-radius: 1rem; padding: 1.5rem 1.6rem;
-      margin-bottom: 1.4rem;
-      border-left: 3px solid #4cc9f0;
-      transition: box-shadow 0.25s, transform 0.2s;
-    }
-    .exp-card:hover { box-shadow: 0 6px 32px -8px rgba(76,201,240,0.15); transform: translateX(4px); }
-    .exp-header {
-      display: flex; flex-wrap: wrap;
-      justify-content: space-between; align-items: baseline;
-      margin-bottom: 0.3rem;
-    }
-    .exp-title { font-size: 1.1rem; font-weight: 700; color: #4cc9f0; }
-    .exp-date { color: #475569; font-size: 0.82rem; font-weight: 500; white-space: nowrap; }
-    .exp-company { font-weight: 600; color: #cbd5e6; margin-bottom: 0.25rem; font-size: 0.92rem; }
-    .exp-sector {
-      font-size: 0.75rem; color: #4cc9f0;
-      background: rgba(76,201,240,0.08);
-      border: 1px solid rgba(76,201,240,0.18);
-      display: inline-block; padding: 0.15rem 0.6rem;
-      border-radius: 20px; margin-bottom: 0.9rem;
-    }
-    .exp-list {
-      padding-left: 1.1rem; color: #94a3b8;
-      font-size: 0.88rem; display: flex; flex-direction: column; gap: 0.35rem;
-    }
-    .exp-list li { line-height: 1.6; }
-    .highlight { color: #e8eeff; font-weight: 500; }
-
-    /* Nested role inside a company card */
-    .role-divider {
-      border: none;
-      border-top: 1px solid #1e1e38;
-      margin: 1.2rem 0;
-    }
-    .role-header {
-      display: flex; flex-wrap: wrap;
-      justify-content: space-between; align-items: baseline;
-      margin: 0.8rem 0 0.3rem 0;
-    }
-    .role-title {
-      font-weight: 600;
-      color: #cbd5e6;
-      font-size: 0.95rem;
-    }
-    .role-date {
-      color: #475569;
-      font-size: 0.8rem;
-      font-weight: 400;
-    }
-    .role-list {
-      padding-left: 1.1rem;
-      color: #94a3b8;
-      font-size: 0.88rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.35rem;
-      margin-bottom: 0.2rem;
-    }
-
-    /* ---------- EDUCATION & LANGUAGES ---------- */
-    .edu-card, .lang-card {
-      background: rgba(14, 14, 34, 0.8);
-      backdrop-filter: blur(4px);
-      border-radius: 1rem; padding: 1.5rem 1.6rem;
-      border-left: 3px solid #b089ff;
-      display: flex; align-items: flex-start; gap: 1.2rem;
-    }
-    .edu-icon { font-size: 2rem; color: #b089ff; flex-shrink: 0; margin-top: 0.15rem; }
-    .edu-card h3 { font-size: 1.05rem; font-weight: 700; color: #e8eeff; margin-bottom: 0.3rem; }
-    .edu-card p { font-size: 0.88rem; color: #64748b; }
-
-    .lang-items {
-      display: flex; flex-wrap: wrap; gap: 1rem 2rem;
-    }
-    .lang-item {
-      display: flex; align-items: center; gap: 0.6rem;
-      color: #cbd5e6;
-    }
-    .lang-item i { color: #4cc9f0; width: 1.2rem; }
-
-    /* ---------- CERTIFICATIONS (CARDS) ---------- */
-    .certs-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 1.5rem;
-      margin-top: 0.5rem;
-    }
-    .cert-card {
-      background: rgba(14, 14, 34, 0.8);
-      backdrop-filter: blur(4px);
-      border-radius: 1.2rem;
-      padding: 1.5rem;
-      border: 1px solid #1e1e38;
-      transition: all 0.3s ease;
-      display: flex;
-      flex-direction: column;
-    }
-    .cert-card:hover {
-      transform: translateY(-4px);
-      border-color: #4cc9f0;
-      box-shadow: 0 12px 28px -10px rgba(76,201,240,0.15);
-    }
-    .cert-card .cert-icon {
-      font-size: 2.2rem;
-      color: #4cc9f0;
-      margin-bottom: 0.5rem;
-    }
-    .cert-card h3 {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: #e8eeff;
-      margin-bottom: 0.2rem;
-    }
-    .cert-card .issuer {
-      color: #94a3b8;
-      font-size: 0.85rem;
-      margin-bottom: 0.4rem;
-    }
-    .cert-card .desc {
-      font-size: 0.88rem;
-      color: #b9c3dc;
-      flex: 1;
-      margin-bottom: 1rem;
-      line-height: 1.6;
-    }
-    .btn-download {
-      background: rgba(76,201,240,0.12);
-      color: #4cc9f0;
-      border: 1px solid rgba(76,201,240,0.3);
-      padding: 0.45rem 1rem;
-      border-radius: 2rem;
-      font-weight: 600;
-      font-size: 0.82rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      width: fit-content;
-      transition: all 0.2s;
-    }
-    .btn-download:hover {
-      background: rgba(76,201,240,0.2);
-      text-decoration: none;
-      color: #4cc9f0;
-    }
-
-    /* ---------- PROJECTS ---------- */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.4rem; margin-top: 0.5rem;
-    }
-    .project-card {
-      background: rgba(14, 14, 34, 0.8);
-      backdrop-filter: blur(4px);
-      border-radius: 1rem; padding: 1.5rem;
-      border: 1px solid #1e1e38;
-      display: flex; flex-direction: column;
-      transition: all 0.3s;
-    }
-    .project-card:hover { transform: translateY(-4px); border-color: rgba(76,201,240,0.35); box-shadow: 0 12px 32px -10px rgba(76,201,240,0.12); }
-    .project-icon { font-size: 1.8rem; color: #4cc9f0; margin-bottom: 0.8rem; }
-    .project-card h3 { font-size: 1rem; font-weight: 700; color: #e8eeff; margin-bottom: 0.4rem; }
-    .project-card p { font-size: 0.84rem; color: #64748b; line-height: 1.65; flex-grow: 1; }
-    .project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.8rem 0; }
-    .tag {
-      background: rgba(76,201,240,0.09);
-      color: #7dd3f7; padding: 0.2rem 0.65rem;
-      border-radius: 20px; font-size: 0.7rem; font-weight: 500;
-    }
-
-    /* ---------- RESUME ---------- */
-    .resume-box {
-      background: rgba(14, 14, 34, 0.8);
-      backdrop-filter: blur(4px);
-      border-radius: 1rem; padding: 2rem;
-      border: 1px solid #1e1e38;
-      display: flex; align-items: center; justify-content: space-between;
-      flex-wrap: wrap; gap: 1.5rem;
-    }
-    .resume-box p { color: #94a3b8; font-size: 0.92rem; max-width: 540px; }
-
-    /* ---------- CONTACT ---------- */
-    .contact-form {
-      background: rgba(14, 14, 34, 0.8);
-      backdrop-filter: blur(4px);
-      padding: 2rem; border-radius: 1.2rem;
-      border: 1px solid #1e1e38;
-    }
-    .form-group { margin-bottom: 1.1rem; }
-    input, textarea {
-      width: 100%; padding: 0.85rem 1rem;
-      background: rgba(18, 18, 42, 0.7);
-      border: 1px solid #2a2a44;
-      border-radius: 0.75rem; color: #e8eeff;
-      font-family: inherit; font-size: 0.9rem; transition: 0.2s;
-    }
-    input:focus, textarea:focus {
-      outline: none; border-color: #4cc9f0;
-      box-shadow: 0 0 0 3px rgba(76,201,240,0.15);
-    }
-    .submit-btn {
-      background: linear-gradient(135deg, #4cc9f0, #6a82ff);
-      color: #0a0a16; font-weight: 700; font-size: 0.92rem;
-      padding: 0.8rem 1.8rem; border: none;
-      border-radius: 2rem; cursor: pointer; transition: 0.2s;
-      display: inline-flex; align-items: center; gap: 0.5rem;
-    }
-    .submit-btn:hover:not(:disabled) { opacity: 0.88; transform: scale(1.02); }
-    .honeypot { position: absolute; left: -9999px; opacity: 0; }
-    .form-status { margin-top: 1rem; padding: 0.7rem; border-radius: 0.75rem; font-size: 0.88rem; }
-    .social-links {
-      display: flex; gap: 1rem; justify-content: center;
-      margin-top: 1.8rem; flex-wrap: wrap;
-    }
-    .social-btn {
-      background: rgba(18, 18, 42, 0.7);
-      padding: 0.6rem 1.3rem;
-      border-radius: 2rem; color: #cbd5e6;
-      border: 1px solid #1e1e38;
-      transition: 0.2s; display: inline-flex; align-items: center; gap: 0.6rem;
-      font-size: 0.88rem;
-    }
-    .social-btn:hover { background: #4cc9f0; color: #0a0a16; border-color: #4cc9f0; text-decoration: none; }
-
-    /* ---------- DIVIDER ---------- */
-    .section-divider {
-      max-width: 1200px; margin: 0 auto;
-      border: none; border-top: 1px solid #1a1a30;
-    }
-
-    /* ---------- FOOTER ---------- */
-    footer {
-      text-align: center; padding: 2rem;
-      background: #07070f;
-      border-top: 1px solid #1a1a30;
-      font-size: 0.82rem; color: #334155;
-    }
-    footer a { color: #475569; }
-    footer a:hover { color: #4cc9f0; }
-
-    /* ---------- RESPONSIVE ---------- */
-    @media (max-width: 900px) {
-      .about-grid { grid-template-columns: 1fr; }
-      .about-stats { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 860px) {
-      .nav-links {
-        position: fixed; top: 62px; right: -100%;
-        flex-direction: column; background: rgba(10,10,22,0.97);
-        backdrop-filter: blur(16px); width: 70%; padding: 2rem;
-        border-radius: 1.2rem; transition: 0.3s; gap: 1.2rem;
-        border: 1px solid #4cc9f020;
-      }
-      .nav-links.open { right: 1rem; }
-      .menu-toggle { display: block; }
-      .hero h1 { font-size: 2.2rem; }
-      .section-title { font-size: 1.6rem; }
-    }
-    @media (max-width: 540px) {
-      section { padding: 3rem 1rem; }
-      .exp-header { flex-direction: column; gap: 0.15rem; }
-      .resume-box { flex-direction: column; }
-      .about-stats { grid-template-columns: repeat(2, 1fr); }
-      .role-header { flex-direction: column; gap: 0.1rem; }
-    }
-  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Mahmoud Awaad",
+    "jobTitle": "Senior Accountant",
+    "description": "Senior Accountant with ACCA DipIFR, financial reporting and Power BI experience",
+    "url": "https://ahmedawaad97.github.io/ahmed-awaad2-portfolio/",
+    "email": "ahmed.m.awaad1@outlook.com",
+    "telephone": "+966569237463",
+    "address": { "@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Tanta University" },
+    "sameAs": [
+      "https://www.linkedin.com/in/ahmed-awaad-dipifr-59103b167/",
+      "https://github.com/AhmedAwaad97"
+    ],
+    "knowsAbout": ["Financial reporting", "IFRS", "VAT and ZATCA compliance", "Power BI", "DAX", "Microsoft Dynamics 365"]
+  }
+  </script>
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav role="navigation" aria-label="Main">
-    <div class="nav-inner">
-      <div class="logo">Ahmed Awaad</div>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
-        <i class="fas fa-bars"></i>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#highlights">Highlights</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a class="wordmark" href="#top">Ahmed Awaad</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn-primary btn-small" href="assets/files/Ahmed_Mahmoud_Awaad_DipIFR_CV_2026.pdf" download>Download CV</a></li>
+        </ul>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <main id="main-content" tabindex="-1">
+  <main id="main">
 
-    <!-- ===== HERO ===== -->
-    <header id="home" data-aos="fade-up">
-      <div class="hero">
-        <div class="hero-eyebrow"><i class="fas fa-certificate"></i> DipIFR (ACCA) · Aspiring Chief Accountant</div>
-        <h1>
-          Ahmed Mahmoud Awaad
-          <small>DipIFR</small>
-        </h1>
-        <h2>Senior Accountant &amp; Power BI Data Analyst</h2>
-        <p class="hero-summary">
-          <strong>6+ years</strong> of progressive experience across retail, FMCG, chemical, and ICT sectors in Egypt and Saudi Arabia.
-          Currently leading the <strong>Commissions Section</strong> at <strong style="color:#e8eeff;">Deraah Trading Co.</strong>
-          (Perfumes &amp; Cosmetics). Expert in ERP (Dynamics 365 &amp; AX), ZATCA/VAT compliance, BNPL reconciliation,
-          and Power BI dashboards. Passionate about automation, fraud detection, and financial process optimisation.
-        </p>
-        <div class="hero-badges">
-          <span class="badge badge-dipifr"><i class="fas fa-certificate"></i> DipIFR (ACCA)</span>
-          <span class="badge"><i class="fas fa-circle-check"></i> Dynamics 365 &amp; AX</span>
-          <span class="badge"><i class="fas fa-circle-check"></i> ZATCA / VAT</span>
-          <span class="badge"><i class="fas fa-circle-check"></i> BNPL (Tamara &amp; Tabby)</span>
-          <span class="badge"><i class="fas fa-circle-check"></i> Power BI &amp; Power Query</span>
-          <span class="badge"><i class="fas fa-circle-check"></i> Fraud Detection</span>
-          <span class="badge"><i class="fas fa-circle-check"></i> IFRS</span>
-        </div>
-        <div class="contact-inline">
-          <span><i class="fas fa-envelope"></i><a href="mailto:ahmed.m.awaad1@outlook.com">ahmed.m.awaad1@outlook.com</a></span>
-          <span><i class="fas fa-phone-alt"></i><a href="tel:+966569237463">+966 56 923 7463</a></span>
-          <span><i class="fab fa-linkedin"></i><a href="https://www.linkedin.com/in/ahmed-awaad-dipifr-59103b167/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-          <span><i class="fas fa-globe"></i><a href="https://ahmedawaad97.github.io/ahmed-awaad2-portfolio/" target="_blank" rel="noopener noreferrer">Portfolio</a></span>
-        </div>
-        <div class="hero-cta">
-          <a href="./assets/files/Ahmed_Mahmoud_Awaad_DipIFR_CV_2026.pdf" download class="btn-primary"><i class="fas fa-file-pdf"></i> Download CV</a>
-          <a href="#projects" class="btn-outline"><i class="fas fa-chart-bar"></i> View Projects</a>
-          <a href="#contact" class="btn-outline"><i class="fas fa-paper-plane"></i> Get in Touch</a>
-        </div>
-      </div>
-    </header>
-
-    <hr class="section-divider">
-
-    <!-- ===== ABOUT ===== -->
-    <section id="about" data-aos="fade-up">
-      <h2 class="section-title">About Me</h2>
-      <p class="section-sub">Finance meets data — building smarter accounting from the ground up</p>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            I'm a <strong>Senior Accountant, DipIFR</strong>, based in Riyadh with a proven track record of combining rigorous financial controls with modern data tools. At Deraah Trading Co., I lead the Commissions Section while also managing banking operations and collections across a large multi‑branch retail network. I build Power BI dashboards that surface insights, detect fraud, and save hours of manual effort.
-          </p>
-          <p>
-            My experience spans retail (perfumes &amp; cosmetics), FMCG, chemical manufacturing, and ICT — giving me a broad understanding of different business models and their accounting challenges. I am passionate about <strong>process automation, strengthening internal controls, and delivering accurate, compliant, data‑driven financial insights</strong>. I hold the <strong>Diploma in International Financial Reporting (DipIFR) from ACCA</strong> and aspire to grow into a <strong>Chief Accountant</strong> role within a large‑scale retail organisation in Saudi Arabia.
-          </p>
-        </div>
-        <div class="about-stats">
-          <div class="stat-box"><div class="stat-num">6+</div><div class="stat-label">Years of Experience</div></div>
-          <div class="stat-box"><div class="stat-num">4</div><div class="stat-label">Industry Sectors</div></div>
-          <div class="stat-box"><div class="stat-num">40%</div><div class="stat-label">Reporting Time Saved</div></div>
-          <div class="stat-box"><div class="stat-num">30%</div><div class="stat-label">Commission Effort Reduced</div></div>
-        </div>
-      </div>
-    </section>
-
-    <hr class="section-divider">
-
-    <!-- ===== PROFESSIONAL HIGHLIGHTS ===== -->
-    <section id="highlights" data-aos="fade-up">
-      <h2 class="section-title">Professional Highlights</h2>
-      <p class="section-sub">Key achievements and areas of expertise</p>
-      <div class="highlights-grid">
-        <span class="highlight-badge"><i class="fas fa-calendar-alt"></i> 6+ Years Experience</span>
-        <span class="highlight-badge"><i class="fas fa-certificate"></i> DipIFR (ACCA)</span>
-        <span class="highlight-badge"><i class="fas fa-chart-pie"></i> Power BI Developer</span>
-        <span class="highlight-badge"><i class="fas fa-cubes"></i> ERP Expert (D365, AX)</span>
-        <span class="highlight-badge"><i class="fas fa-store"></i> Retail Industry</span>
-        <span class="highlight-badge"><i class="fas fa-file-invoice"></i> Financial Reporting (IFRS)</span>
-        <span class="highlight-badge"><i class="fas fa-file-invoice"></i> ZATCA / VAT Compliance</span>
-        <span class="highlight-badge"><i class="fas fa-university"></i> Banking &amp; Collections</span>
-        <span class="highlight-badge"><i class="fas fa-cogs"></i> Automation &amp; Commissions</span>
-        <span class="highlight-badge"><i class="fas fa-shield-halved"></i> Fraud Detection</span>
-      </div>
-    </section>
-
-    <hr class="section-divider">
-
-    <!-- ===== SKILLS ===== -->
-    <section id="skills" data-aos="fade-up">
-      <h2 class="section-title">Core Competencies</h2>
-      <p class="section-sub">Technical expertise paired with operational depth</p>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <i class="fas fa-cubes"></i>
-          <h3>ERP Systems</h3>
-          <p>Dynamics 365, Dynamics AX, Double Click</p>
-        </div>
-        <div class="skill-card">
-          <i class="fas fa-chart-bar"></i>
-          <h3>Power BI &amp; DAX</h3>
-          <p>Dashboards, data modeling, drill‑through</p>
-        </div>
-        <div class="skill-card">
-          <i class="fas fa-file-excel"></i>
-          <h3>Advanced Excel</h3>
-          <p>Power Query, Pivot Tables, automation</p>
-        </div>
-        <div class="skill-card">
-          <i class="fas fa-landmark"></i>
-          <h3>ZATCA &amp; VAT</h3>
-          <p>E‑invoicing compliance, VAT returns</p>
-        </div>
-        <div class="skill-card">
-          <i class="fas fa-credit-card"></i>
-          <h3>BNPL Reconciliation</h3>
-          <p>Tamara &amp; Tabby installment matching</p>
-        </div>
-        <div class="skill-card">
-          <i class="fas fa-shield-halved"></i>
-          <h3>Fraud Detection</h3>
-          <p>POS &amp; Visa collection analytics</p>
-        </div>
-        <div class="skill-card">
-          <i class="fas fa-rotate"></i>
-          <h3>Bank Reconciliation</h3>
-          <p>Daily &amp; monthly, multi‑branch</p>
-        </div>
-        <div class="skill-card">
-          <i class="fas fa-file-invoice-dollar"></i>
-          <h3>AR / AP Management</h3>
-          <p>End‑to‑end cycle, supplier &amp; customer</p>
-        </div>
-        <div class="skill-card">
-          <i class="fas fa-book-open"></i>
-          <h3>Financial Reporting</h3>
-          <p>Month‑end &amp; year‑end close, P&amp;L, BS</p>
-        </div>
-        <div class="skill-card">
-          <i class="fas fa-gears"></i>
-          <h3>Process Improvement</h3>
-          <p>Automation, internal controls, workflows</p>
-        </div>
-      </div>
-    </section>
-
-    <hr class="section-divider">
-
-    <!-- ===== EXPERIENCE ===== -->
-    <section id="experience" data-aos="fade-up">
-      <h2 class="section-title">Professional Experience</h2>
-      <p class="section-sub">6+ years across Egypt and Saudi Arabia</p>
-
-      <!-- Deraah -->
-      <div class="exp-card" data-aos="fade-up" data-aos-delay="50">
-        <div class="exp-header">
-          <span class="exp-title">Senior Accountant</span>
-          <span class="exp-date">Mar 2025 – Present</span>
-        </div>
-        <div class="exp-company">Deraah Trading Company — Riyadh, Saudi Arabia</div>
-        <div class="exp-sector">Perfumes, Cosmetics &amp; Accessories · Multi‑Branch Retail</div>
-        <ul class="exp-list">
-          <li>Managed the bank section end‑to‑end, including daily/monthly reconciliations, Sales Store deposit matching, and shortage/surplus adjustments across all branches.</li>
-          <li><span class="highlight">Developed a Power BI dashboard for shortage &amp; surplus analysis</span> — reduced reporting time and manual effort by <span class="highlight">40%</span>, significantly accelerating month‑end task completion across the finance team.</li>
-          <li>Designed analytical reports that <span class="highlight">successfully detected fraud</span> by sales representatives in Sales Store POS/card collections (Visa network), enabling corrective action and strengthening internal controls.</li>
-          <li>Took full ownership of the commissions section; restructured workflows and automated calculations — reducing processing time and effort by approximately <span class="highlight">30%</span>.</li>
-          <li>Reconcile and validate installment reports from BNPL platforms (<span class="highlight">Tamara &amp; Tabby</span>), ensuring accurate revenue recognition and settlement matching.</li>
-          <li>Record and review all journal entries; manage AR/AP via Dynamics 365, collaborate with procurement and operations to ensure financial accuracy and compliance.</li>
-        </ul>
-      </div>
-
-      <!-- Integrated Technics -->
-      <div class="exp-card" data-aos="fade-up" data-aos-delay="80">
-        <div class="exp-header">
-          <span class="exp-title">Senior Accountant</span>
-          <span class="exp-date">Dec 2022 – Mar 2025</span>
-        </div>
-        <div class="exp-company">Integrated Technics — Cairo, Egypt</div>
-        <div class="exp-sector">System Integrator · Security &amp; ICT</div>
-        <ul class="exp-list">
-          <li>Managed accounts payable and established a structured database for the accounting program.</li>
-          <li>Oversaw project follow‑ups with suppliers, customers, logistics coordinators, and pre‑sales teams.</li>
-          <li>Assisted with audits, tax preparations, and preparation of financial reports for regulatory bodies and shareholders.</li>
-          <li>Managed the general ledger and supported month‑end and year‑end closing processes.</li>
-          <li>Collaborated with the accounting manager to interpret complex financial data for stakeholders.</li>
-        </ul>
-      </div>
-
-      <!-- Tawreda.com (combined card with two roles) -->
-      <div class="exp-card" data-aos="fade-up" data-aos-delay="110">
-        <div class="exp-company">Tawreda.com — Cairo, Egypt</div>
-        <div class="exp-sector">HORECA Food Supply</div>
-
-        <!-- Senior Accountant role -->
-        <div class="role-header">
-          <span class="role-title">Senior Accountant</span>
-          <span class="role-date">Jan 2021 – Dec 2022</span>
-        </div>
-        <ul class="role-list">
-          <li>Prepared financial statements (Income Statement &amp; Statement of Financial Position) in compliance with accounting standards.</li>
-          <li>Prepared VAT returns in coordination with external auditors and tax consultants.</li>
-          <li>Developed and presented monthly sales and profitability management reports to support decision‑making.</li>
-          <li>Supervised the accounting team to ensure timely and accurate month‑end closing.</li>
-          <li>Maintained daily accounts and managed month‑end closing, including correcting journal entries.</li>
-          <li>Oversaw AR/AP with timely customer follow‑up; reconciled transactions and maintained a daily Cash Flow Sheet.</li>
-        </ul>
-
-        <hr class="role-divider" />
-
-        <!-- Junior Accountant role -->
-        <div class="role-header">
-          <span class="role-title">Junior Accountant</span>
-          <span class="role-date">Jul 2019 – Jan 2021</span>
-        </div>
-        <ul class="role-list">
-          <li>Prepared and recorded journal entries, assisted departments with expense reviews.</li>
-          <li>Maintained a fixed assets register, calculated depreciation, and managed online banking transactions.</li>
-          <li>Monitored daily cash balances and assisted with payroll accruals.</li>
-        </ul>
-      </div>
-    </section>
-
-    <hr class="section-divider">
-
-    <!-- ===== POWER BI PROJECTS ===== -->
-    <section id="projects" data-aos="fade-up">
-      <h2 class="section-title">Power BI &amp; Automation Projects</h2>
-      <p class="section-sub">Downloadable .pbix files — real dashboards, real business impact</p>
-      <div class="projects-grid">
-
-        <div class="project-card">
-          <div class="project-icon"><i class="fas fa-store"></i></div>
-          <h3>Shortage &amp; Surplus Dashboard</h3>
-          <p>Multi‑branch retail analysis for Deraah. Automated daily cash variance tracking, reduced manual reporting by 40%, and surfaced fraud signals in POS collections.</p>
-          <div class="project-tags">
-            <span class="tag">Power BI</span><span class="tag">Retail</span><span class="tag">Fraud Detection</span><span class="tag">DAX</span>
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Bridging Accounting Expertise with Data-Driven Financial Insights.</h1>
+          <p class="positioning">Senior Accountant | ACCA DipIFR | Financial Reporting | Power BI &amp; Data Analytics</p>
+          <p class="hero-desc">Senior Accountant and ACCA DipIFR holder with 7+ years in financial operations, reporting and accounting processes. I combine accounting expertise with Power BI, Excel and data analysis to turn financial data into business insights.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="assets/files/Ahmed_Mahmoud_Awaad_DipIFR_CV_2026.pdf" download>Download my CV</a>
+            <a class="btn btn-ghost" href="#projects">Explore my projects</a>
+            <a class="btn btn-ghost" href="#contact">Let's connect</a>
           </div>
-          <span class="btn-download" style="opacity:0.5; cursor:default;"><i class="fas fa-lock"></i> Internal — Not Public</span>
         </div>
 
-        <div class="project-card">
-          <div class="project-icon"><i class="fas fa-file-invoice-dollar"></i></div>
-          <h3>Income Statement Report</h3>
-          <p>Interactive P&amp;L with revenue breakdown, gross margin analysis, and period‑over‑period comparisons using time intelligence.</p>
-          <div class="project-tags">
-            <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Finance</span>
-          </div>
-          <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Income%20Statement%20Report.pbix" download class="btn-download"><i class="fas fa-download"></i> Download .pbix</a>
+        <div class="hero-visual">
+          <figure class="photo">
+            <img src="assets/images/ahmed-awaad-portrait.jpg" width="800" height="1000" fetchpriority="high" alt="Portrait of Ahmed Mahmoud Awaad in a dark suit and tie, against a grey background">
+          </figure>
+          <aside class="ledger hero-facts" aria-label="Summary of position">
+            <dl>
+              <div class="ledger-row"><dt>Position</dt><dd>Senior Accountant, Riyadh</dd></div>
+              <div class="ledger-row"><dt>Qualification</dt><dd>ACCA DipIFR, 2026</dd></div>
+              <div class="ledger-row"><dt>Experience</dt><dd><span class="num" data-count="7" data-suffix="+">7+</span> years across Egypt and Saudi Arabia</dd></div>
+              <div class="ledger-row"><dt>Reporting effort</dt><dd><span class="num" data-count="40" data-suffix="%">40%</span> lower with a Power BI shortage and surplus dashboard</dd></div>
+              <div class="ledger-row"><dt>Systems</dt><dd>Microsoft Dynamics 365 F&amp;O, Dynamics AX, Power BI, Excel</dd></div>
+              <div class="ledger-row"><dt>Tax</dt><dd>VAT and ZATCA compliance</dd></div>
+            </dl>
+          </aside>
         </div>
-
-        <div class="project-card">
-          <div class="project-icon"><i class="fas fa-chart-line"></i></div>
-          <h3>Sales &amp; Profit Dashboard</h3>
-          <p>Interactive filtering, profit margins by product category, and business health KPIs with drill‑through by period and segment.</p>
-          <div class="project-tags">
-            <span class="tag">Profitability</span><span class="tag">Dashboard</span><span class="tag">Power BI</span>
-          </div>
-          <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Sales%20%26%20Profit%20Dashboard.pbix" download class="btn-download"><i class="fas fa-download"></i> Download .pbix</a>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon"><i class="fas fa-chart-bar"></i></div>
-          <h3>Sales Performance Dashboard</h3>
-          <p>Regional team productivity analysis with drill‑down capabilities, ranking visuals, and YoY performance indicators.</p>
-          <div class="project-tags">
-            <span class="tag">Performance</span><span class="tag">Drill‑through</span><span class="tag">Regional</span>
-          </div>
-          <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Sales%20Performance%20Dashboard.pbix" download class="btn-download"><i class="fas fa-download"></i> Download .pbix</a>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon"><i class="fas fa-car"></i></div>
-          <h3>Car Sales Dashboard</h3>
-          <p>KPIs covering total units sold, average price, YoY trends, and time intelligence metrics across sales channels.</p>
-          <div class="project-tags">
-            <span class="tag">Sales Analysis</span><span class="tag">Time Intelligence</span>
-          </div>
-          <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Car%20Sales%20Dashboard.pbix" download class="btn-download"><i class="fas fa-download"></i> Download .pbix</a>
-        </div>
-
       </div>
     </section>
 
-    <hr class="section-divider">
-
-    <!-- ===== CERTIFICATIONS ===== -->
-    <section id="certifications" data-aos="fade-up">
-      <h2 class="section-title">Certifications &amp; Professional Development</h2>
-      <p class="section-sub">Globally recognised qualifications and continuous learning</p>
-      <div class="certs-grid">
-
-        <!-- DipIFR ACCA -->
-        <div class="cert-card">
-          <div class="cert-icon"><i class="fas fa-graduation-cap"></i></div>
-          <h3>Diploma in International Financial Reporting (DipIFR)</h3>
-          <div class="issuer">ACCA</div>
-          <div class="desc">Globally recognised diploma covering International Financial Reporting Standards (IFRS).</div>
-          <a href="./assets/files/Ahmed_Awaad_DipIFR_ACCA_Certificate.pdf" download class="btn-download"><i class="fas fa-download"></i> Download Certificate</a>
+    <!-- About -->
+    <section class="section tint" id="about" aria-labelledby="about-title">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="about-title">7+ years in accounting, and a data toolkit to match</h2>
         </div>
+        <div class="about-body">
+          <p>I started as a junior accountant at Tawreda.com in Cairo in 2019. I kept the fixed assets register, watched daily cash balances, and helped with payroll accruals. Within eighteen months I was preparing financial statements and VAT returns, and by 2021 I was supervising the accounting team through month-end close.</p>
+          <p>At Integrated Technics in Cairo I took full responsibility for supplier accounts and the general ledger. I supported audits, tax work and financial reports for regulators and shareholders.</p>
+          <p>Since March 2025 I have worked in Riyadh for a multi-branch retail network. I lead the commissions section, and I manage the bank section end to end, from daily reconciliations to shortage and surplus adjustments across all branches.</p>
+          <p>The part of the job I care about most is how reporting gets done. Power Query now consolidates the monthly attendance and deduction files into one sheet, and a Power BI dashboard cut reporting time and manual effort by 40%. I want the numbers I produce to be traceable and repeatable. I also hold the ACCA Diploma in International Financial Reporting (DipIFR), issued in 2026.</p>
 
-        <!-- DipIFR Preparation -->
-        <div class="cert-card">
-          <div class="cert-icon"><i class="fas fa-certificate"></i></div>
-          <h3>DipIFR Preparation Certificate</h3>
-          <div class="issuer">Efham IFRS</div>
-          <div class="desc">Successfully completed professional DipIFR preparation program.</div>
-          <a href="./assets/files/Ahmed_Awaad_DipIFR_Efham_IFRS_Certificate.pdf" download class="btn-download"><i class="fas fa-download"></i> Download Certificate</a>
+          <ul class="pillars">
+            <li>
+              <h3>Financial reporting</h3>
+              <p>IFRS statements, month-end and year-end close, trial balance and general ledger.</p>
+            </li>
+            <li>
+              <h3>Controls and compliance</h3>
+              <p>Bank reconciliations, accounts receivable and payable, BNPL settlement matching, VAT and ZATCA returns, and discrepancy review in POS and card collections.</p>
+            </li>
+            <li>
+              <h3>Data and automation</h3>
+              <p>Power BI dashboards, DAX measures, Power Query and Excel models that replace manual consolidation.</p>
+            </li>
+          </ul>
         </div>
-
-        <!-- Updated CV -->
-        <div class="cert-card" id="resume">
-          <div class="cert-icon"><i class="fas fa-file-alt"></i></div>
-          <h3>Professional CV</h3>
-          <div class="issuer">Ahmed Mahmoud Awaad, DipIFR</div>
-          <div class="desc">Latest CV including all experience, DipIFR qualification, and updated achievements.</div>
-          <a href="./assets/files/Ahmed_Mahmoud_Awaad_DipIFR_CV_2026.pdf" download class="btn-download"><i class="fas fa-download"></i> Download CV</a>
-        </div>
-
       </div>
     </section>
 
-    <hr class="section-divider">
+    <!-- Experience -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="experience-title">Experience</h2>
+          <p class="sub">Four roles in Cairo and Riyadh, from junior accountant to senior accountant.</p>
+        </div>
+        <ol class="timeline">
 
-    <!-- ===== EDUCATION ===== -->
-    <section id="education" data-aos="fade-up">
-      <h2 class="section-title">Education</h2>
-      <p class="section-sub">Academic foundation in accounting and commerce</p>
-      <div class="edu-card">
-        <div class="edu-icon"><i class="fas fa-university"></i></div>
+          <li class="role">
+            <div class="role-meta">
+              <p class="dates">Mar 2025 – Present</p>
+              <p class="place">Riyadh, Saudi Arabia</p>
+            </div>
+            <div>
+              <h3>Senior Accountant</h3>
+              <p class="org">Deraah Trading Company</p>
+              <p class="sector">Perfumes, cosmetics and accessories, in a multi-branch retail network</p>
+              <ul class="results">
+                <li>Built a Power BI dashboard for shortage and surplus analysis, cutting reporting time and manual effort by 40% and speeding up month-end completion for the finance team.</li>
+                <li>Restructured the commissions workflow and automated its calculations, reducing processing time and effort by approximately 30%.</li>
+                <li>Cut some processing tasks from about 3 hours to 5 minutes by refreshing the data source.</li>
+                <li>Automated and consolidated attendance reports using Power Query.</li>
+                <li>Identified discrepancies in POS collections and Visa card payments.</li>
+              </ul>
+              <ul class="duties">
+                <li>Lead the commissions section, calculating commissions and bonuses for sellers, supervisors and managers, posting accrual and payment entries, and preparing sales competition calculations.</li>
+                <li>Manage the bank section end to end, including daily and monthly reconciliations, sales-store deposit matching, and shortage and surplus adjustments across all branches.</li>
+                <li>Reconcile and validate BNPL installment reports from Tamara and Tabby, ensuring accurate revenue recognition and settlement matching.</li>
+                <li>Record purchase invoices and process supplier settlements.</li>
+                <li>Record and review all journal entries, manage accounts receivable and payable in Microsoft Dynamics 365, and work with procurement and operations on accuracy and compliance.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role">
+            <div class="role-meta">
+              <p class="dates">Dec 2022 – Mar 2025</p>
+              <p class="place">Cairo, Egypt</p>
+            </div>
+            <div>
+              <h3>Senior Accountant</h3>
+              <p class="org">Integrated Technics</p>
+              <p class="sector">System integrator for security and ICT solutions</p>
+              <ul class="duties">
+                <li>Held full responsibility for supplier accounts.</li>
+                <li>Managed the purchase and sales order cycle, coordinating with suppliers, customers, pre-sales teams and logistics until goods were delivered and installed at the customer site.</li>
+                <li>Managed the general ledger and supported month-end and year-end closing.</li>
+                <li>Assisted with audits, tax preparation and financial reports for regulators and shareholders.</li>
+                <li>Set up a structured database for the accounting program.</li>
+                <li>Worked with the accounting manager to interpret complex financial data for stakeholders.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role">
+            <div class="role-meta">
+              <p class="dates">Jan 2021 – Dec 2022</p>
+              <p class="place">Cairo, Egypt</p>
+            </div>
+            <div>
+              <h3>Senior Accountant</h3>
+              <p class="org">Tawreda.com</p>
+              <p class="sector">HORECA food supply</p>
+              <ul class="results">
+                <li>Performed monthly and year-end physical inventory counts, comparing actual stock with system balances and calculating shortage and surplus differences.</li>
+              </ul>
+              <ul class="duties">
+                <li>Managed customer and supplier accounts, including timely receivables follow-up and transaction reconciliation.</li>
+                <li>Prepared financial statements, including the income statement and statement of financial position, in line with accounting standards.</li>
+                <li>Prepared VAT returns on inputs and outputs with external auditors and tax consultants.</li>
+                <li>Closed monthly and annual accounts, prepared the trial balance, and posted reconciliation and correcting entries.</li>
+                <li>Developed and presented monthly sales and profitability reports to support management decisions.</li>
+                <li>Supervised the accounting team to keep month-end closing accurate and on time.</li>
+                <li>Maintained a daily cash flow sheet.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role">
+            <div class="role-meta">
+              <p class="dates">Jul 2019 – Jan 2021</p>
+              <p class="place">Cairo, Egypt</p>
+            </div>
+            <div>
+              <h3>Junior Accountant</h3>
+              <p class="org">Tawreda.com</p>
+              <p class="sector">HORECA food supply</p>
+              <ul class="duties">
+                <li>Prepared and recorded journal entries, and helped departments with expense reviews.</li>
+                <li>Maintained the fixed assets register, calculated depreciation, and managed online banking transactions.</li>
+                <li>Monitored daily cash balances and helped with payroll accruals.</li>
+              </ul>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section tint" id="projects" aria-labelledby="projects-title">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="projects-title">Power BI projects</h2>
+          <p class="sub">Sample reports you can download and open in Power BI Desktop, with case studies for the four public files.</p>
+        </div>
         <div>
-          <h3>Bachelor of Commerce — Accounting Department (English Section)</h3>
-          <p>Tanta University &nbsp;|&nbsp; 2015 – 2019 &nbsp;|&nbsp; Grade: Good</p>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="financial-reporting" aria-pressed="false">Financial reporting</button>
+            <button type="button" data-filter="sales-analysis" aria-pressed="false">Sales analysis</button>
+          </div>
+
+          <ul class="project-list">
+            <li class="project" data-category="financial-reporting">
+              <img class="shot" src="assets/images/projects/income-statement-report.jpg" width="1800" height="1041" loading="lazy" alt="Income Statement Report: current and previous period table with % change, and KPI cards for revenue, cost of goods sold, gross profit and net income.">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3><a href="projects/income-statement-report.html">Income Statement Report</a></h3>
+                  <p class="category">Financial reporting</p>
+                </div>
+                <div class="project-text">
+                  <p>Interactive P&amp;L with revenue breakdown, gross margin analysis, and period-over-period comparisons using time intelligence.</p>
+                  <p class="tools">Power BI, DAX, Finance</p>
+                </div>
+                <div class="project-links">
+                  <a href="projects/income-statement-report.html">Case study<span class="sr-only"> for the Income Statement Report</span></a>
+                  <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Income%20Statement%20Report.pbix" download>Download .pbix</a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project" data-category="sales-analysis">
+              <img class="shot" src="assets/images/projects/sales-profit-dashboard.jpg" width="1800" height="1041" loading="lazy" alt="Sales and Profit Dashboard, sales page: total revenue, a target gauge, revenue by channel, revenue by continent and item category growth, with a map.">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3><a href="projects/sales-profit-dashboard.html">Sales &amp; Profit Dashboard</a></h3>
+                  <p class="category">Sales analysis</p>
+                </div>
+                <div class="project-text">
+                  <p>Interactive filtering, profit margins by product category, business health KPIs, and drill-through by period and segment.</p>
+                  <p class="tools">Power BI, DAX, Profitability</p>
+                </div>
+                <div class="project-links">
+                  <a href="projects/sales-profit-dashboard.html">Case study<span class="sr-only"> for the Sales and Profit Dashboard</span></a>
+                  <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Sales%20%26%20Profit%20Dashboard.pbix" download>Download .pbix</a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project" data-category="sales-analysis">
+              <img class="shot" src="assets/images/projects/sales-performance-dashboard.jpg" width="1800" height="1041" loading="lazy" alt="Sales Performance Dashboard: total revenue, revenue last year, monthly revenue chart and revenue by channel.">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3><a href="projects/sales-performance-dashboard.html">Sales Performance Dashboard</a></h3>
+                  <p class="category">Sales analysis</p>
+                </div>
+                <div class="project-text">
+                  <p>Regional team productivity analysis with drill-down capabilities, ranking visuals, and year-over-year performance indicators.</p>
+                  <p class="tools">Power BI, DAX, Drill-through</p>
+                </div>
+                <div class="project-links">
+                  <a href="projects/sales-performance-dashboard.html">Case study<span class="sr-only"> for the Sales Performance Dashboard</span></a>
+                  <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Sales%20Performance%20Dashboard.pbix" download>Download .pbix</a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project" data-category="sales-analysis">
+              <img class="shot" src="assets/images/projects/car-sales-dashboard.jpg" width="1800" height="1041" loading="lazy" alt="Car Sales Dashboard, main page: year-to-date total sales, average price and cars sold, a weekly sales trend, sales by body style and colour, a map by dealer region and a company table.">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3><a href="projects/car-sales-dashboard.html">Car Sales Dashboard</a></h3>
+                  <p class="category">Sales analysis</p>
+                </div>
+                <div class="project-text">
+                  <p>KPIs covering total units sold, average price, year-over-year trends, and time intelligence metrics across sales channels.</p>
+                  <p class="tools">Power BI, DAX, Time intelligence</p>
+                </div>
+                <div class="project-links">
+                  <a href="projects/car-sales-dashboard.html">Case study<span class="sr-only"> for the Car Sales Dashboard</span></a>
+                  <a href="https://raw.githubusercontent.com/AhmedAwaad97/ahmed-awaad2-portfolio/main/Car%20Sales%20Dashboard.pbix" download>Download .pbix</a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project wide" data-category="confidential">
+              <div class="project-body">
+                <div class="project-head">
+                  <h3>Shortage and Surplus Dashboard</h3>
+                  <p class="category">Work project, confidential</p>
+                </div>
+                <div class="project-text">
+                  <p>Power BI analysis of cash shortages and surpluses across a multi-branch retail network. It cut reporting time and manual effort by 40%.</p>
+                  <p class="tools">Power BI, DAX</p>
+                </div>
+                <div class="project-links">
+                  <p class="note">Internal report. Details are available on request.</p>
+                </div>
+              </div>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <hr class="section-divider">
-
-    <!-- ===== LANGUAGES ===== -->
-    <section id="languages" data-aos="fade-up">
-      <h2 class="section-title">Languages</h2>
-      <p class="section-sub">Communication proficiency</p>
-      <div class="edu-card lang-card">
-        <div class="lang-items">
-          <span class="lang-item"><i class="fas fa-language"></i> <strong>Arabic</strong> — Native</span>
-          <span class="lang-item"><i class="fas fa-language"></i> <strong>English</strong> — Professional Working Proficiency</span>
+    <!-- Skills -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="skills-title">Skills by discipline</h2>
+          <p class="sub">As listed in my CV. No self-rated levels.</p>
+        </div>
+        <div class="skill-cols">
+          <div>
+            <h3>Accounting and finance</h3>
+            <ul>
+              <li>Financial reporting under IFRS</li>
+              <li>General ledger and month-end close</li>
+              <li>Accounts receivable and payable</li>
+              <li>Bank reconciliation</li>
+              <li>Financial analysis and financial modeling</li>
+              <li>Commissions and bonus calculations</li>
+              <li>Payroll and employee benefits</li>
+              <li>ZATCA compliance and VAT reporting</li>
+              <li>Internal controls</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Data and analytics</h3>
+            <ul>
+              <li>Power BI</li>
+              <li>DAX</li>
+              <li>Power Query</li>
+              <li>Excel: Power Query, pivot tables and automation</li>
+              <li>Data modeling</li>
+              <li>Reporting automation</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Systems and tools</h3>
+            <ul>
+              <li>Microsoft Dynamics 365 F&amp;O</li>
+              <li>Microsoft Dynamics AX</li>
+              <li>Double Click</li>
+              <li>Microsoft Excel</li>
+              <li>Microsoft Word and Access</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <hr class="section-divider">
+    <!-- Certifications and education -->
+    <section class="section tint" id="certifications" aria-labelledby="certifications-title">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="certifications-title">Certifications</h2>
+          <p class="sub">Where a certificate file is available, it opens in a viewer on this page.</p>
+        </div>
+        <div>
+          <ul class="cert-list">
+            <li class="cert">
+              <div>
+                <h3>Diploma in International Financial Reporting (DipIFR)</h3>
+                <p class="issuer">ACCA, June 2026</p>
+                <p class="detail">ACCA registration number 6826089. Certificate number 5086826089254.</p>
+              </div>
+              <a class="view" href="assets/files/Ahmed_Awaad_DipIFR_ACCA_Certificate.pdf" data-viewer data-title="ACCA DipIFR certificate">View certificate</a>
+            </li>
+            <li class="cert">
+              <div>
+                <h3>DipIFR preparation certificate</h3>
+                <p class="issuer">Efham IFRS</p>
+                <p class="detail">Successfully completed the professional DipIFR preparation program.</p>
+              </div>
+              <a class="view" href="assets/files/Ahmed_Awaad_DipIFR_Efham_IFRS_Certificate.pdf" data-viewer data-title="Efham IFRS DipIFR preparation certificate">View certificate</a>
+            </li>
+            <li class="cert">
+              <div>
+                <h3>Data Analysis Diploma focusing on Excel &amp; Power BI</h3>
+                <p class="issuer">Pioneers Hub, November 2025</p>
+                <p class="detail">40 hours, for data analysis and visualization.</p>
+              </div>
+              <a class="view" href="assets/files/Ahmed_Mahmoud_Awaad_Pioneers_Hub_Data_Analysis_Diploma.pdf" data-viewer data-title="Pioneers Hub Data Analysis Diploma">View certificate</a>
+            </li>
+            <li class="cert">
+              <div>
+                <h3>Advanced Excel for data analysis</h3>
+                <p class="issuer">Coursera, January 2022</p>
+              </div>
+            </li>
+            <li class="cert">
+              <div>
+                <h3>Qualified Accountant Diploma (QAD)</h3>
+                <p class="issuer">Iyak training institution, February 2020</p>
+              </div>
+            </li>
+            <li class="cert">
+              <div>
+                <h3>Certificate of Appreciation, Accounting Excel</h3>
+                <p class="issuer">Iyak training institution, February 2021</p>
+              </div>
+              <a class="view" href="assets/files/Ahmed_Mahmoud_Awaad_Iyak_Accounting_Excel_Certificate.png" data-viewer data-title="Iyak Accounting Excel certificate">View certificate</a>
+            </li>
+            <li class="cert">
+              <div>
+                <h3>Fundamentals of Artificial Intelligence</h3>
+                <p class="issuer">Saudi Data and AI Authority (SDAIA), 19 July 2025</p>
+              </div>
+              <a class="view" href="assets/files/Ahmed_Mahmoud_Awaad_SDAIA_AI_Fundamentals_Certificate.png" data-viewer data-title="SDAIA Fundamentals of Artificial Intelligence certificate">View certificate</a>
+            </li>
+          </ul>
 
-    <!-- ===== CONTACT ===== -->
-    <section id="contact" data-aos="fade-up">
-      <h2 class="section-title">Get in Touch</h2>
-      <p class="section-sub">Hiring, collaboration, or a quick question — happy to connect</p>
-      <div class="contact-form">
-        <form id="contactForm" action="https://formspree.io/f/xrbynngg" method="POST">
-          <!-- NOTE: Update the Formspree endpoint if you want submissions to go to ahmed.m.awaad1@outlook.com -->
-          <input type="hidden" name="_subject" value="Portfolio contact — Ahmed Awaad (ahmed.m.awaad1@outlook.com)">
-          <div class="form-group">
-            <input type="text" name="name" placeholder="Your Name" required autocomplete="name">
+          <div class="education">
+            <h3>Education</h3>
+            <dl class="ledger">
+              <div class="ledger-row"><dt>Degree</dt><dd>Bachelor of Commerce, English Section, Accounting Department</dd></div>
+              <div class="ledger-row"><dt>University</dt><dd>Tanta University, 2015 – 2019</dd></div>
+            </dl>
           </div>
-          <div class="form-group">
-            <input type="email" name="email" placeholder="Email Address" required autocomplete="email">
+
+          <div class="education">
+            <h3>Languages</h3>
+            <dl class="ledger">
+              <div class="ledger-row"><dt>Arabic</dt><dd>Native</dd></div>
+              <div class="ledger-row"><dt>English</dt><dd>Professional working proficiency</dd></div>
+            </dl>
           </div>
-          <div class="form-group">
-            <textarea name="message" rows="4" placeholder="Your message..." required></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- Videos: hidden until data/videos.json contains entries -->
+    <section class="section" id="videos" aria-labelledby="videos-title" hidden>
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="videos-title">Videos</h2>
+          <p class="sub">Power BI demonstrations, Excel and Power Query tutorials, and financial reporting explanations.</p>
+        </div>
+        <ul class="video-list" id="video-list"></ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 id="contact-title">Let's turn financial data into better business decisions.</h2>
+          <p class="sub">For hiring, freelance accounting, Excel and Power BI work, or a question about a report.</p>
+          <dl class="contact-rows">
+            <div class="ledger-row"><dt>Email</dt><dd><a href="mailto:ahmed.m.awaad1@outlook.com">ahmed.m.awaad1@outlook.com</a></dd></div>
+            <div class="ledger-row"><dt>Phone</dt><dd><a href="tel:+966569237463">+966 56 923 7463</a></dd></div>
+            <div class="ledger-row"><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/ahmed-awaad-dipifr-59103b167/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ahmed-awaad-dipifr-59103b167</a></dd></div>
+            <div class="ledger-row"><dt>GitHub</dt><dd><a href="https://github.com/AhmedAwaad97" target="_blank" rel="noopener noreferrer">github.com/AhmedAwaad97</a></dd></div>
+            <div class="ledger-row"><dt>Location</dt><dd>Riyadh, Saudi Arabia</dd></div>
+          </dl>
+        </div>
+
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/xrbynngg" method="POST">
+          <input type="hidden" name="_subject" value="Portfolio contact: Ahmed Awaad (ahmed.m.awaad1@outlook.com)">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required autocomplete="name">
           </div>
-          <input type="text" name="_gotcha" class="honeypot" autocomplete="off">
-          <button type="submit" class="submit-btn" id="submitBtn">Send Message <i class="fas fa-paper-plane"></i></button>
-          <div id="formStatus" class="form-status" aria-live="polite"></div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn btn-primary" id="submitBtn">Send message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
-        <div class="social-links">
-          <a href="https://www.linkedin.com/in/ahmed-awaad-dipifr-59103b167/" target="_blank" rel="noopener noreferrer" class="social-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
-          <a href="https://github.com/AhmedAwaad97/ahmed-awaad2-portfolio" target="_blank" rel="noopener noreferrer" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
-          <a href="mailto:ahmed.m.awaad1@outlook.com" class="social-btn"><i class="fas fa-envelope"></i> Email</a>
-          <a href="tel:+966569237463" class="social-btn"><i class="fas fa-phone-alt"></i> +966 56 923 7463</a>
-          <a href="https://ahmedawaad97.github.io/ahmed-awaad2-portfolio/" target="_blank" rel="noopener noreferrer" class="social-btn"><i class="fas fa-globe"></i> Portfolio</a>
-        </div>
       </div>
     </section>
 
   </main>
 
-  <footer>
-    <p>© <span id="currentYear"></span> Ahmed Mahmoud Awaad, DipIFR &nbsp;·&nbsp; Senior Accountant &amp; Power BI Analyst &nbsp;·&nbsp; Riyadh, KSA</p>
-    <p style="margin-top:0.4rem;">
-      <a href="https://github.com/AhmedAwaad97/ahmed-awaad2-portfolio" target="_blank" rel="noopener noreferrer">View Source on GitHub</a>
-    </p>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Ahmed Mahmoud Awaad, DipIFR. Senior Accountant in Riyadh, Saudi Arabia.</p>
+      <p><a href="https://github.com/AhmedAwaad97/ahmed-awaad2-portfolio" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+    </div>
   </footer>
 
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>
-    AOS.init({ duration: 650, once: true, offset: 30 });
+  <!-- Certificate viewer. Falls back to opening the file in a new tab when <dialog> is unsupported. -->
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head">
+      <h2 id="viewer-title">Certificate</h2>
+      <div class="actions-inline">
+        <a class="btn btn-ghost btn-small" id="viewer-open" href="#" target="_blank" rel="noopener">Open file</a>
+        <button class="btn btn-primary btn-small" type="button" data-close>Close</button>
+      </div>
+    </div>
+    <iframe id="viewer-frame" title="Certificate file" src="about:blank"></iframe>
+  </dialog>
 
-    document.getElementById('currentYear').textContent = new Date().getFullYear();
-
-    // Navbar scroll effect
-    const nav = document.querySelector('nav');
-    window.addEventListener('scroll', () => {
-      nav.classList.toggle('scrolled', window.scrollY > 30);
-    });
-
-    // Mobile menu toggle
-    const menuBtn = document.getElementById('menuToggle');
-    const navLinks = document.getElementById('navLinks');
-    menuBtn.addEventListener('click', () => {
-      const expanded = navLinks.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', expanded);
-    });
-    document.querySelectorAll('#navLinks a').forEach(link => {
-      link.addEventListener('click', () => {
-        navLinks.classList.remove('open');
-        menuBtn.setAttribute('aria-expanded', 'false');
-      });
-    });
-
-    // Contact form
-    const form = document.getElementById('contactForm');
-    const statusDiv = document.getElementById('formStatus');
-    const submitBtn = document.getElementById('submitBtn');
-
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      if (form.querySelector('input[name="_gotcha"]').value) return;
-
-      const formData = new FormData(form);
-      submitBtn.disabled = true;
-      submitBtn.innerHTML = 'Sending… <i class="fas fa-spinner fa-spin"></i>';
-      statusDiv.innerHTML = '';
-
-      try {
-        const res = await fetch(form.action, {
-          method: 'POST',
-          body: formData,
-          headers: { 'Accept': 'application/json' }
-        });
-        if (res.ok) {
-          statusDiv.innerHTML = '✅ Message sent — I will reply shortly.';
-          statusDiv.style.color = '#10b981';
-          form.reset();
-        } else {
-          throw new Error();
-        }
-      } catch {
-        statusDiv.innerHTML = '❌ Something went wrong. Please email me directly.';
-        statusDiv.style.color = '#f87171';
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = 'Send Message <i class="fas fa-paper-plane"></i>';
-        setTimeout(() => { statusDiv.innerHTML = ''; }, 8000);
-      }
-    });
-  </script>
+  <script src="js/site.js" defer></script>
 </body>
 </html>
